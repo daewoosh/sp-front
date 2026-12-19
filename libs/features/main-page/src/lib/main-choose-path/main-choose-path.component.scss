@@ -2,6 +2,22 @@
   margin-bottom: 10px;
 }
 
+// The exchanger card is alone in its column, so on desktop it stretches to the
+// height of the online-courses card and keeps its button at the bottom.
+@media screen and (min-width: 992px) {
+  .choose-path-stretch {
+    display: flex;
+    flex: 1;
+
+    > div {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  }
+}
+
 .flex-2 {
   flex-grow: 2;
   flex-shrink: 0;

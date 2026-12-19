@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 
 import { CommonModule } from '@angular/common';
-import { RouterLink } from '@angular/router';
 import { LeadFormComponent } from '@sp/common/lead-form';
 
 @Component({
@@ -9,6 +8,6 @@ import { LeadFormComponent } from '@sp/common/lead-form';
   templateUrl: './beginner-payment-form.component.html',
   styleUrls: ['./beginner-payment-form.component.scss'],
   standalone: true,
-  imports: [CommonModule, RouterLink, LeadFormComponent],
+  imports: [CommonModule, LeadFormComponent],
 })
 export class BeginnerPaymentFormComponent {}

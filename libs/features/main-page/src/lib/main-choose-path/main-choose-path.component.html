@@ -1,8 +1,9 @@
 <div class="max-w-6xl pt-12 m-auto px-4 lg:px-0" id="choose-path">
   <div class="text-[30px] mb-10">Выбери свой путь в покерной вселенной:</div>
   <div class="flex flex-col gap-3 lg:flex-row lg:gap-12">
-    <div style="flex-basis: 452px;flex-grow: 0">
-      <sp-choose-path-block imgSrc="/assets/images/main/main-cards.png"
+    <div class="lg:flex lg:flex-col" style="flex-basis: 452px;flex-grow: 0">
+      <sp-choose-path-block class="choose-path-stretch"
+                             imgSrc="/assets/images/main/main-cards.png"
                              header="Лучший обменник игровой валюты в индустрии" [goTo]="exchangeUrl"
                              name="Обменник">
         <div class="text-sm mt-4">
@@ -12,18 +13,6 @@
           деньги на карту.
         </div>
       </sp-choose-path-block>
-      <div class="lg:mt-16">
-        <sp-choose-path-block imgSrc="/assets/images/main/bonus.png"
-                               header="Реферальная бонусная программа" goTo="/bonus"
-                               bottomMargin="28px"
-                               name="Бонусы">
-          <div class="text-sm mt-4 mb-12">
-            Предлагает обучающий материал самого высокого уровня совершенно бесплатно.<br>
-            Это отличная возможность как для новичков, так и для искушённых опытом профессионалов подтянуть свои
-            покерные знания и поднять игру на качественно новый уровень.
-          </div>
-        </sp-choose-path-block>
-      </div>
     </div>
     <div style="flex:2">
       <sp-online-courses></sp-online-courses>

@@ -12,10 +12,6 @@ export const appRoutes: Route[] = [
     path: "",
     component: PageLayoutComponent,
     children: [
-      {
-        path: "bonus",
-        loadComponent: () => import('@sp/bonuses-page').then(mod => mod.BonusesPageComponent),
-      },
       // {
       //   path: "advanced",
       //   loadComponent: () => import('@sp/advanced-course-page').then(mod => mod.AdvancedCoursePageComponent),
